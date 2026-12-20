@@ -4,7 +4,7 @@
 # Investigate and modify
 
 def getTarget():
-  targetAnimal = input("Please enter the target animal you are searching for")
+  targetAnimal = input("Please enter the target animal you are searching for: ")
 
   return targetAnimal
 
@@ -15,9 +15,12 @@ def getCircusAnimalsList():
 
 def countOccurrences(targetAnimal, animals):
   occurrences = 0
-  #for i in range(len.....):
-  #  if animals[i] == ......:
-  # FINISH OFF THIS CODE
+  for i in range (len(animals)):
+      if animals[i] == targetAnimal:
+          occurrences = occurrences + 1
+  return occurrences
+
+
 
 def printOccurrences(occurrences):
   print(occurrences)
